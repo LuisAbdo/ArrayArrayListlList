@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ArrayArrayListlList/ArrayArrayListlList.csproj" />
+  <Project Path="ArrayList/ArrayList.csproj" />
+  <Project Path="Associacao/Associacao.csproj" />
+  <Project Path="List/List.csproj" />
+</Solution>
