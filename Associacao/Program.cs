@@ -1,4 +1,17 @@
-﻿public class Produto
+﻿Fornecedor forn1 = new Fornecedor("Empresa1", "111111111");
+Produto prod1 = new Produto("Produto1",10.90);
+Categoria cat1 = new Categoria("Categoria1");
+//Bilateral produto->fornecedor
+prod1.Fornecedores.Add(forn1); 
+//Agregação Unilateral produto-Categoria
+prod1.CategoriaProduto = cat1;
+//Associação bilateral fornecedor->produto
+Fornecedor forn2 = new Fornecedor("Empresa2", "2222222");
+Produto prod2 = new Produto("Produto2", 15.50);
+Produto prod3 = new Produto("Produto3", 30.30);
+forn2.Produtos.Add(prod2);
+forn2.Produtos.Add(prod3);
+public class Produto
 {
     public Produto(string nome, double preco)
     {
